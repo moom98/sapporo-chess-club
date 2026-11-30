@@ -16,9 +16,9 @@
   },
   "dependencies": {
     "@astrojs/rss": "^4.0.19",
-    "@astrojs/sitemap": "^3.7.5",
+    "@astrojs/sitemap": "^3.7.6",
     "@tailwindcss/typography": "^0.5.20",
-    "astro": "^7.4.12",
+    "astro": "^7.4.13",
     "marked": "^18.2.1"
   },
   "devDependencies": {
