@@ -30,7 +30,7 @@ for (const file of pages) {
   const meta = tags(html, "meta");
   const canonical = links.filter((link) => link.rel === "canonical");
   assert.equal(canonical.length, 1, `${file}: canonical`);
-  const expected = `${origin}/${file.replace(/index\.html$/, "")}`;
+  const expected = `${origin}/${file.replace(/index\.html$/, "").split("/").map(encodeURIComponent).join("/")}`;
   assert.equal(canonical[0].href, expected, `${file}: canonical URL`);
   const noindex = meta.some((tag) => tag.name === "robots" && tag.content.includes("noindex"));
   if (!noindex) {
